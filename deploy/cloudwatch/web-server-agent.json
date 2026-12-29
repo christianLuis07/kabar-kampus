@@ -1,0 +1,57 @@
+{
+  "agent": {
+    "metrics_collection_interval": 60,
+    "run_as_user": "root"
+  },
+  "logs": {
+    "logs_collected": {
+      "files": {
+        "collect_list": [
+          {
+            "file_path": "/var/log/nginx/kabar-kampus-web.access.log",
+            "log_group_name": "/kabar-kampus/web-nginx-access",
+            "log_stream_name": "{instance_id}/web-nginx-access",
+            "retention_in_days": 7,
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/nginx/kabar-kampus-web.error.log",
+            "log_group_name": "/kabar-kampus/web-nginx-error",
+            "log_stream_name": "{instance_id}/web-nginx-error",
+            "retention_in_days": 7,
+            "timezone": "UTC"
+          }
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "namespace": "CWAgent",
+    "append_dimensions": {
+      "InstanceId": "${aws:InstanceId}"
+    },
+    "metrics_collected": {
+      "mem": {
+        "measurement": [
+          "mem_used_percent"
+        ],
+        "metrics_collection_interval": 60
+      },
+      "disk": {
+        "measurement": [
+          "used_percent"
+        ],
+        "resources": [
+          "/"
+        ],
+        "ignore_file_system_types": [
+          "sysfs",
+          "devtmpfs",
+          "tmpfs",
+          "squashfs"
+        ],
+        "metrics_collection_interval": 60
+      }
+    }
+  }
+}

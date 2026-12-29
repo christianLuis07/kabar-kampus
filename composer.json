@@ -1,0 +1,29 @@
+{
+    "name": "kelompok-kwc/kabar-kampus",
+    "description": "Kabar Kampus - portal berita dan pengumuman kampus (UAS Keamanan Web dan Cloud)",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.2",
+        "ext-fileinfo": "*",
+        "ext-gd": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "aws/aws-sdk-php": "^3.415"
+    },
+    "autoload": {
+        "psr-4": {
+            "KabarKampus\\": "src/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.28"
+        },
+        "sort-packages": true,
+        "optimize-autoloader": true
+    }
+}

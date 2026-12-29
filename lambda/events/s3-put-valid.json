@@ -1,0 +1,38 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-12-28T10:15:30.123Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "AWS:AROAEXAMPLEROLEID:i-0abc123def4567890"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "10.0.3.25"
+      },
+      "responseElements": {
+        "x-amz-request-id": "C3D13FE58DE4C810",
+        "x-amz-id-2": "FMyUVURIY8/IgAtTv8xRjskZQpcIZ9KG4V5Wp6S7S/JRWeUWerMUE5JgHvANOjpD"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "kabar-kampus-articles-created",
+        "bucket": {
+          "name": "kabar-kampus-media-123456789012",
+          "ownerIdentity": {
+            "principalId": "A3NL1KOZZKExample"
+          },
+          "arn": "arn:aws:s3:::kabar-kampus-media-123456789012"
+        },
+        "object": {
+          "key": "articles/2026/12/a1b2c3d4e5f60718293a4b5c6d7e8f90.jpg",
+          "size": 245678,
+          "eTag": "d41d8cd98f00b204e9800998ecf8427e",
+          "sequencer": "0067700C9A1B2C3D4E"
+        }
+      }
+    }
+  ]
+}

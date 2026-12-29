@@ -1,0 +1,72 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-12-28T11:00:00.000Z",
+      "eventName": "ObjectCreated:Put",
+      "responseElements": {
+        "x-amz-request-id": "1111AAAA2222BBBB"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "kabar-kampus-articles-created",
+        "bucket": {
+          "name": "kabar-kampus-media-123456789012",
+          "arn": "arn:aws:s3:::kabar-kampus-media-123456789012"
+        },
+        "object": {
+          "key": "articles/2026/12/11111111111111111111111111111111.jpg",
+          "size": 120000,
+          "sequencer": "0067701000000000A1"
+        }
+      }
+    },
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-12-28T11:00:01.000Z",
+      "eventName": "ObjectRemoved:Delete",
+      "responseElements": {
+        "x-amz-request-id": "3333CCCC4444DDDD"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "kabar-kampus-articles-removed",
+        "bucket": {
+          "name": "kabar-kampus-media-123456789012",
+          "arn": "arn:aws:s3:::kabar-kampus-media-123456789012"
+        },
+        "object": {
+          "key": "articles/2026/12/22222222222222222222222222222222.png",
+          "sequencer": "0067701000000000A2"
+        }
+      }
+    },
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-12-28T11:00:02.000Z",
+      "eventName": "ObjectCreated:CompleteMultipartUpload",
+      "responseElements": {
+        "x-amz-request-id": "5555EEEE6666FFFF"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "kabar-kampus-articles-created",
+        "bucket": {
+          "name": "kabar-kampus-media-123456789012",
+          "arn": "arn:aws:s3:::kabar-kampus-media-123456789012"
+        },
+        "object": {
+          "key": "articles/2026/12/33333333333333333333333333333333.svg",
+          "size": 15432,
+          "sequencer": "0067701000000000A3"
+        }
+      }
+    }
+  ]
+}

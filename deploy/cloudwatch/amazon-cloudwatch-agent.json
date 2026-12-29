@@ -1,0 +1,71 @@
+{
+  "agent": {
+    "metrics_collection_interval": 60,
+    "run_as_user": "root"
+  },
+  "logs": {
+    "logs_collected": {
+      "files": {
+        "collect_list": [
+          {
+            "file_path": "/var/log/kabar-kampus/app.log",
+            "log_group_name": "/kabar-kampus/app",
+            "log_stream_name": "{instance_id}/app",
+            "retention_in_days": 7,
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/nginx/kabar-kampus-app.access.log",
+            "log_group_name": "/kabar-kampus/nginx-access",
+            "log_stream_name": "{instance_id}/nginx-access",
+            "retention_in_days": 7,
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/nginx/kabar-kampus-app.error.log",
+            "log_group_name": "/kabar-kampus/nginx-error",
+            "log_stream_name": "{instance_id}/nginx-error",
+            "retention_in_days": 7,
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/kabar-kampus/php-error.log",
+            "log_group_name": "/kabar-kampus/php-fpm",
+            "log_stream_name": "{instance_id}/php-fpm",
+            "retention_in_days": 7,
+            "timezone": "UTC"
+          }
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "namespace": "CWAgent",
+    "append_dimensions": {
+      "InstanceId": "${aws:InstanceId}"
+    },
+    "metrics_collected": {
+      "mem": {
+        "measurement": [
+          "mem_used_percent"
+        ],
+        "metrics_collection_interval": 60
+      },
+      "disk": {
+        "measurement": [
+          "used_percent"
+        ],
+        "resources": [
+          "/"
+        ],
+        "ignore_file_system_types": [
+          "sysfs",
+          "devtmpfs",
+          "tmpfs",
+          "squashfs"
+        ],
+        "metrics_collection_interval": 60
+      }
+    }
+  }
+}
